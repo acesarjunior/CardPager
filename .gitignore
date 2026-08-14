@@ -1,0 +1,31 @@
+# Downloaded/local toolchains
+.tools/
+**/.tools/
+
+# Arduino/Cardputer build output
+cardputer/out/
+out/
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Android/Gradle local output
+.gradle/
+**/.gradle/
+android/local.properties
+android/app/build/
+*.apk
+*.aab
+
+# Local IDE/editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+.DS_Store
+
+# Misc caches
+__pycache__/
+*.pyc

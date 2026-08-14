@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="CardPager Companion v1.8.0" android:textStyle="bold" android:textSize="26sp" />
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Checking status..." android:textSize="16sp" />
+
+        <Button android:id="@+id/notificationAccess" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="Enable notification access" />
+        <Button android:id="@+id/contactsAccess" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="Enable contacts for New Message (optional)" />
+        <Button android:id="@+id/startBridge" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="Start / connect CardPager" />
+        <Button android:id="@+id/batterySettings" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="Lenovo battery settings (set Unrestricted)" />
+
+        <Button android:id="@+id/testDirect" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="TEST 1 — BLE + Czech/Portuguese accents" />
+        <Button android:id="@+id/testNotification" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="TEST 2 — Android notification + reply" />
+        <Button android:id="@+id/testQueue" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="TEST 3 — Queue / history / accents" />
+        <Button android:id="@+id/stopBridge" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="Stop bridge" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:textSize="15sp"
+            android:text="v1.8.0 keeps the existing WhatsApp inbox/history/reply, UTF-8, battery indicator, New Message, auto reconnect and screen-sleep behavior. It also forwards Android call-style notifications to the Cardputer as a temporary call overlay; answer/decline remain on Android.\n\nCardputer inbox: J/K choose contact, Enter opens, X dismisses locally, M opens New Message.\nConversation: J older / K newer, Enter replies, Q back. Up to 12 recent messages per conversation are kept and reconnect resends are deduplicated.\n\nNew Message is optional: enable Contacts once, press M on Cardputer, choose a phone contact, type the text. Android opens/prepares WhatsApp; because personal WhatsApp has no public API for arbitrary silent sending, you still confirm Send in WhatsApp.\n\nTEST 1 checks UTF-8 accents. TEST 3 posts accented sample conversations." />
+    </LinearLayout>
+</ScrollView>

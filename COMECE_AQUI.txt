@@ -1,0 +1,5 @@
+CardPager v1.8.1
+1. Rode ./BUILD_ALL_UBUNTU.sh ou use o pacote Safe Update.
+2. Instale primeiro o APK v1.8.1 por cima do atual.
+3. Copie o BIN v1.8.1 para o SD e instale com M5Launcher.
+4. Mantenha o acesso a notificacoes habilitado. Chamadas aparecem como overlay temporario.
